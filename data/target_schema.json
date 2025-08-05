@@ -1,0 +1,10 @@
+{
+"table_name": "customers",
+"columns": [
+    {"name": "customer_id", "type": "INTEGER"},
+    {"name": "full_name", "type": "TEXT"},
+    {"name": "email", "type": "TEXT"},
+    {"name": "phone_number", "type": "TEXT"},
+    {"name": "join_date", "type": "DATE"}
+]
+}
